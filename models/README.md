@@ -42,4 +42,4 @@ The threaded rod runs through the handle. Squeezing the handle pulls on the rod,
 | `hand/grip_main_body` | unchanged from Edraki et al., [project on GitHub](https://github.com/mahdiaredraki/A-Novel-3D-Printed-Device-for-Unconstrained-Grip-Force-Measurements) | MIT, see `hand/grip_main_body_LICENSE.txt` |
 | `box/*` | changed size and openings (November 2026), from [Parametric rugged box](https://www.printables.com/model/755929) by LockManipulator | GPL-3.0, see `box/LICENSE.txt` |
 | `hand/sensor_case_*` | the top half started from a [load cell holder on Printables](https://www.printables.com/model/155845) | see the model page |
-| `hand/nut_holder`, `hand/load_cell_strap`, `toe/*` | own design | |
+| `hand/nut_holder`, `hand/load_cell_strap`, `toe/*` | own design | CC BY 4.0, see [LICENSE](../LICENSE) |

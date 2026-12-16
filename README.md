@@ -146,3 +146,12 @@ The handle is the open-source design by Edraki et al.,
 [A 3D-Printed Device for Unconstrained Grip Force Measurements](https://doi.org/10.1109/TOH.2025.3591300) (2025). The
 toe interface is inspired by the [toe tracker by Haï](https://docs.hai-vr.dev/docs/research/toe-tracking).
 All model sources and their licences are listed in [models/](models/README.md).
+
+## License
+
+© 2026 Niko Pallas. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see [LICENSE](LICENSE)):
+you can use, share and change this work, also commercially, as long as you give credit.
+
+This does not cover the parts made by others, which keep their own licences: the handle (`models/hand/grip_main_body`,
+MIT), the box (`models/box/`, GPL-3.0) and the load cell holder that `models/hand/sensor_case_top` started from.
+See [models/](models/README.md#sources-and-licences).
