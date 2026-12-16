@@ -149,10 +149,14 @@ All model sources and their licences are listed in [models/](models/README.md).
 
 ## License
 
-© 2026 Niko Pallas. Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see [LICENSE](LICENSE)):
-you can use, share and change this work, also commercially, as long as you give credit and share
+© 2026 Niko Pallas. You can use, share and change this work, also commercially, as long as you give credit and share
 your changed version under the same licence.
 
-This does not cover the parts made by others, which keep their own licences: the handle (`models/hand/grip_main_body`,
-MIT), the box (`models/box/`, GPL-3.0) and the load cell holder that `models/hand/sensor_case_top` started from.
+| Part | Licence |
+|---|---|
+| 3D models, images, documentation | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), see [LICENSE](LICENSE) |
+| `firmware/` and `notebook/` | [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html), see [firmware/LICENSE](firmware/LICENSE) |
+
+Parts made by others keep their own licences: the handle (`models/hand/grip_main_body`, MIT), the box (`models/box/`,
+GPL-3.0) and the load cell holder that `models/hand/sensor_case_top` started from.
 See [models/](models/README.md#sources-and-licences).
