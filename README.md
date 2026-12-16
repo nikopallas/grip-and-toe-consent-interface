@@ -21,6 +21,14 @@ toe:  flex sensor ──────→ ESP32 ──┘
 Each sensor board broadcasts every reading. The receiver prints them all as text lines over USB. There is no pairing
 and no Wi-Fi network: any receiver in range gets every packet.
 
+**Hand**
+
+![Hand interface: box with XIAO ESP32 and amplifier, handle based on Edraki et al., load cell connected by a metal rod, and the interface in use](images/hand_overview.png)
+
+**Toe**
+
+![Toe interface: box with XIAO ESP32, flex sensor, TPU straps, and the sensor worn on a foot](images/toe_overview.png)
+
 ## Folders
 
 | Folder | What is in it |
